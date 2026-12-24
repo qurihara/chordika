@@ -53,7 +53,7 @@ stl/inverted/       bonus: the 12 Chordika cards with the pipe order mirrored
                     PETG on the Bambu Lab H2D (recorika_chromatic_*_h2d_petg)
 3mf/inverted/       the same 12 inverted cards, pre-sliced
 video/              short clips of the cards being played
-assets/             cheat sheets (JA/EN), chord maps for all 12 keys, photos and figures
+assets/             cheat sheets (JA/EN, PDF and PNG), chord maps for all 12 keys, photos and figures
 ```
 
 **Hear them:** start with the [demo video on YouTube](https://www.youtube.com/watch?v=5BZod5VixxM).

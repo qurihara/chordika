@@ -53,7 +53,7 @@ stl/inverted/       おまけ。笛の並びを左右逆にした Chordika 12枚
                     PETG は Bambu Lab H2D 用（recorika_chromatic_*_h2d_petg）
 3mf/inverted/       同じく逆並び版 12枚
 video/              実際に吹いているところの短い動画
-assets/             早見表（日英）、12調ぶんの対応表、写真と図版
+assets/             早見表（日英、PDF と PNG）、12調ぶんの対応表、写真と図版
 ```
 
 **音を聴くには**、まず[デモ映像（YouTube）](https://www.youtube.com/watch?v=-cbyvgwa6VM)を
