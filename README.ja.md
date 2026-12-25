@@ -33,7 +33,7 @@ For English, see [README.md](README.md).
 | C / Am なら | G | Em | **C** | Am | F | Dm |
 | G / Em なら | D | Bm | **G** | Em | C | Am |
 
-位置は、窓を上にして吹き込み口を手前に置いたときの、左から数えた番号です。カードには
+位置は、四角い穴のある面を上にして、吹き込み口を手前に置いたときの、左から数えた番号です。カードには
 主音の位置に＊が刻んであります。
 
 したがって1枚のカードに、**長調とその平行短調の和音がひと通り**そろいます。欠けるのは
@@ -53,7 +53,7 @@ stl/inverted/       おまけ。笛の並びを左右逆にした Chordika 12枚
                     PETG は Bambu Lab H2D 用（recorika_chromatic_*_h2d_petg）
 3mf/inverted/       同じく逆並び版 12枚
 video/              実際に吹いているところの短い動画
-assets/             早見表（日英、PDF と PNG）、12調ぶんの対応表、写真と図版
+assets/             早見表（A4 の1枚版と、カードと同じ大きさの版。日英、PDF と PNG）、12調ぶんの対応表、写真と図版
 ```
 
 **音を聴くには**、まず[デモ映像（YouTube）](https://www.youtube.com/watch?v=-cbyvgwa6VM)を
